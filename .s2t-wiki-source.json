@@ -1,0 +1,17 @@
+{
+  "sourceRepository": "joeyliang1024/S2T-UI",
+  "sourceRef": "feat/bug-fix",
+  "reviewedSourceCommit": "071aeb62d1490aba3722d83440593c89fbee4abc",
+  "hashes": {
+    "Home.md": "07c4001a85b40bb214567d355b67b464e1bfb3df6101df5bf407b3a61f7f8a21",
+    "Getting-Started.md": "28abacb7ed7496f34d74205641a9b46483660f39e70a40ee959e46518a0f6502",
+    "Repository-Layout.md": "2dd78712bb1c5b475577226d8210f12c6ba1d767cdca4e47263ecb7be29cf850",
+    "Development-Standards.md": "1d712dcd3b9a2b26bcce3ee149ce60e8dbd76ff905e4eba46460939c95d10e9f",
+    "Documentation-Standards.md": "dd5b383050ca9f6c707d3fb78e039c296211b8ddbcbdb0c56a055bc5f93f4917",
+    "Testing-and-Validation.md": "3d5e9a680f983584b6db958e34145686790bb2acc0e6b89ceedee34e0638f163",
+    "Deployment-and-Operations.md": "390acaa1a109241599bf7fb33dcab8597b799cf197e4fb33850e4c99bfc4c02e",
+    "Wiki-Maintenance.md": "5786aec66e79f3c6caf8481b8436807b3beef56ef5ba61bbc4ba8ae8ff8d5dae",
+    "_Sidebar.md": "0a9ac3fb3523e5acd11954015e46751907b63fc215b421a5b0698f2f34df8584",
+    "_Footer.md": "33518f8e92542f579cfd1de0ba8961c3859730e18014e3753342bb9097e699ba"
+  }
+}
